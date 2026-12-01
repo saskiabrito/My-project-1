@@ -1,5 +1,6 @@
 using UnityEngine;
 
+
 public class PlayerMovement : MonoBehaviour
 {
     public float speed = 5f;
@@ -7,6 +8,9 @@ public class PlayerMovement : MonoBehaviour
     public Transform groundCheck;
     public LayerMask groundLayer;
 
+    public AudioSource audioSource; // Referencia al AudioSource para el sonido de salto
+    public AudioClip jumpsound;
+    
     private Rigidbody2D rb;
     private float moveInput;
     private Animator animator;
@@ -16,7 +20,7 @@ public class PlayerMovement : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
         animator = GetComponent<Animator>();
     }
-
+    
     void Update(){
         moveInput =  Input.GetAxisRaw("Horizontal");
 
