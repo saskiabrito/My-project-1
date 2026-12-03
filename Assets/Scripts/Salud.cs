@@ -8,16 +8,25 @@ public class Salud : MonoBehaviour
     void Start()
     {
         vidaActual = vidaMaxima;
+        Debug.Log("[Salud] '" + gameObject.name + "' inició con vida: " + vidaActual + "/" + vidaMaxima);
     }
 
     public void CambiarVida(int cantidad)
     {
         vidaActual = Mathf.Clamp(vidaActual + cantidad, 0, vidaMaxima);
-        Debug.Log("Vida: " + vidaActual);
+        Debug.Log("[Salud] Cambio: " + cantidad + " | Vida actual: " + vidaActual + "/" + vidaMaxima);
 
         if (vidaActual <= 0)
         {
-            GameManager.Instance.GameOver();
+            Debug.Log("[Salud] La vida llegó a 0 -> Ejecutando GameOver()");
+            if (GameManager.Instance != null)
+            {
+                GameManager.Instance.GameOver();
+            }
+            else
+            {
+                Debug.LogWarning("[Salud] No se encontró GameManager.Instance en la escena.");
+            }
         }
     }
 }

@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 875448737450582527}
   - component: {fileID: 3877698469778384821}
   - component: {fileID: 2347275020401081925}
+  - component: {fileID: 2347275020401081926}
   m_Layer: 0
   m_Name: Dano
   m_TagString: Untagged
@@ -80,7 +81,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
   m_Color: {r: 1, g: 0, b: 0, a: 1}
@@ -129,3 +130,18 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_Radius: 0.5
+--- !u!114 &2347275020401081926
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6493388048182352973}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b63af1a3e7ccea46bd8a2945b7510cf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ModificadorVida
+  cantidad: -10
+  destruirAlTocar: 1
+  sonido: {fileID: 8300000, guid: ac69d339c61c208479c12122bbaaf81c, type: 3}

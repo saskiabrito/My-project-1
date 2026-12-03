@@ -128,6 +128,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2881374}
+  - component: {fileID: 2881375}
   m_Layer: 0
   m_Name: GameManager
   m_TagString: Untagged
@@ -150,6 +151,22 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2881375
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2881373}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1814209ef358e7f4688f53cbe3d73b78, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameManager
+  score: 0
+  scoreText: {fileID: 1627934876}
+  gameOverPanel: {fileID: 0}
+  gameOverSound: {fileID: 8300000, guid: e2f988c1931030f44a406ab6aec14856, type: 3}
 --- !u!1 &357144175
 GameObject:
   m_ObjectHideFlags: 0
@@ -512,9 +529,11 @@ GameObject:
   - component: {fileID: 674735274}
   - component: {fileID: 674735276}
   - component: {fileID: 674735277}
+  - component: {fileID: 674735278}
+  - component: {fileID: 674735279}
   m_Layer: 0
   m_Name: player
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -566,7 +585,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: 8182608229772872910, guid: eda726630be3cfe48b6aa565c2b6913c, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -686,6 +705,8 @@ MonoBehaviour:
   groundLayer:
     serializedVersion: 2
     m_Bits: 8
+  audioSource: {fileID: 1127985964}
+  jumpsound: {fileID: 8300000, guid: da90d6e8f41c4a94a9316ab05c08f6d0, type: 3}
 --- !u!95 &674735277
 Animator:
   serializedVersion: 7
@@ -708,6 +729,33 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &674735278
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 674735270}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8163e752f2440e2428a05064da4a8686, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Salud
+  vidaMaxima: 100
+  vidaActual: 100
+--- !u!114 &674735279
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 674735270}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0bf06a75b8b64494ea2a4a82b2b271ad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerCollision
+  crashSound: {fileID: 8300000, guid: ac69d339c61c208479c12122bbaaf81c, type: 3}
 --- !u!1 &724349987
 GameObject:
   m_ObjectHideFlags: 0
@@ -6933,7 +6981,7 @@ AudioSource:
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: da90d6e8f41c4a94a9316ab05c08f6d0, type: 3}
-  m_PlayOnAwake: 1
+  m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
   Loop: 0
@@ -7045,7 +7093,7 @@ AudioSource:
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: e6036b4388a1fa244b052c5176c130f2, type: 3}
-  m_PlayOnAwake: 1
+  m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
   Loop: 0
@@ -7142,7 +7190,7 @@ AudioSource:
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: ac69d339c61c208479c12122bbaaf81c, type: 3}
-  m_PlayOnAwake: 1
+  m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
   Loop: 0
@@ -7239,7 +7287,7 @@ AudioSource:
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: e2f988c1931030f44a406ab6aec14856, type: 3}
-  m_PlayOnAwake: 1
+  m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
   Loop: 0
@@ -7573,6 +7621,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ModificadorVida
   cantidad: -10
   destruirAlTocar: 1
+  sonido: {fileID: 8300000, guid: ac69d339c61c208479c12122bbaaf81c, type: 3}
 --- !u!61 &1662987391
 BoxCollider2D:
   m_ObjectHideFlags: 0
