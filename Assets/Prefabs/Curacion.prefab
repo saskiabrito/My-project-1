@@ -81,10 +81,10 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 2
+  m_SortingOrder: 4
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
-  m_Color: {r: 0, g: 1, b: 0.14938408, a: 1}
+  m_Sprite: {fileID: -251864790952300765, guid: a3bc6c4b104ec9f408de60a07c0522b3, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -129,7 +129,7 @@ CircleCollider2D:
   m_CompositeOperation: 0
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
-  m_Radius: 0.5
+  m_Radius: 0.45
 --- !u!114 &4886701181050556856
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -142,6 +142,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6b63af1a3e7ccea46bd8a2945b7510cf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ModificadorVida
-  cantidad: 10
+  cantidad: 1
   destruirAlTocar: 1
-  sonido: {fileID: 8300000, guid: e6036b4388a1fa244b052c5176c130f2, type: 3}
+  sonido: {fileID: 8300000, guid: ea45f89270155dc419c6c64e2a3c8efb, type: 3}

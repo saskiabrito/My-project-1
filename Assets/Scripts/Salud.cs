@@ -1,32 +1,84 @@
+using System.Collections;
 using UnityEngine;
 
 public class Salud : MonoBehaviour
 {
-    public int vidaMaxima = 100;
+    public int vidaMaxima = 3;
     public int vidaActual;
+    public float tiempoInvulnerabilidad = 1.0f;
+
+    private float ultimoDanoTiempo = -10f;
+    private SpriteRenderer spriteRenderer;
+    private Coroutine flashCoroutine;
+
+    void Awake()
+    {
+        spriteRenderer = GetComponent<SpriteRenderer>();
+        vidaActual = vidaMaxima;
+    }
 
     void Start()
     {
-        vidaActual = vidaMaxima;
-        Debug.Log("[Salud] '" + gameObject.name + "' inició con vida: " + vidaActual + "/" + vidaMaxima);
+        if (GameManager.Instance != null)
+        {
+            GameManager.Instance.UpdateHeartsUI(vidaActual, vidaMaxima);
+        }
+    }
+
+    public bool PuedeRecibirDano()
+    {
+        return vidaActual > 0 && Time.time >= ultimoDanoTiempo + tiempoInvulnerabilidad;
     }
 
     public void CambiarVida(int cantidad)
     {
-        vidaActual = Mathf.Clamp(vidaActual + cantidad, 0, vidaMaxima);
-        Debug.Log("[Salud] Cambio: " + cantidad + " | Vida actual: " + vidaActual + "/" + vidaMaxima);
+        if (vidaActual <= 0) return;
 
-        if (vidaActual <= 0)
+        if (cantidad < 0)
         {
-            Debug.Log("[Salud] La vida llegó a 0 -> Ejecutando GameOver()");
-            if (GameManager.Instance != null)
+            if (!PuedeRecibirDano()) return;
+            ultimoDanoTiempo = Time.time;
+
+            if (spriteRenderer != null)
+            {
+                if (flashCoroutine != null) StopCoroutine(flashCoroutine);
+                flashCoroutine = StartCoroutine(FlashInvulnerabilidad());
+            }
+        }
+
+        vidaActual = Mathf.Clamp(vidaActual + cantidad, 0, vidaMaxima);
+
+        if (GameManager.Instance != null)
+        {
+            GameManager.Instance.UpdateHeartsUI(vidaActual, vidaMaxima);
+
+            if (vidaActual <= 0)
             {
                 GameManager.Instance.GameOver();
             }
-            else
+        }
+    }
+
+    private IEnumerator FlashInvulnerabilidad()
+    {
+        float endTime = Time.time + tiempoInvulnerabilidad;
+        while (Time.time < endTime)
+        {
+            if (spriteRenderer != null)
             {
-                Debug.LogWarning("[Salud] No se encontró GameManager.Instance en la escena.");
+                spriteRenderer.color = new Color(1f, 0.45f, 0.45f, 0.55f);
             }
+            yield return new WaitForSeconds(0.1f);
+            if (spriteRenderer != null)
+            {
+                spriteRenderer.color = Color.white;
+            }
+            yield return new WaitForSeconds(0.1f);
+        }
+
+        if (spriteRenderer != null)
+        {
+            spriteRenderer.color = Color.white;
         }
     }
 }

@@ -1,0 +1,767 @@
+fileFormatVersion: 2
+guid: f9d4af90e872f4d46ab6c1f4baa675e3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8346807817223770508
+    second: fondo_tiles_0
+  - first:
+      213: -9203851952184938406
+    second: fondo_tiles_1
+  - first:
+      213: -7703480146302329099
+    second: fondo_tiles_2
+  - first:
+      213: 700113141509908445
+    second: fondo_tiles_3
+  - first:
+      213: -325640195362350842
+    second: fondo_tiles_4
+  - first:
+      213: 3230554779956803529
+    second: fondo_tiles_5
+  - first:
+      213: -4209857272494855325
+    second: fondo_tiles_6
+  - first:
+      213: -5913483751362712744
+    second: fondo_tiles_7
+  - first:
+      213: -6970686909940177215
+    second: fondo_tiles_8
+  - first:
+      213: -6055566581449665975
+    second: fondo_tiles_9
+  - first:
+      213: 3834360600433690243
+    second: fondo_tiles_10
+  - first:
+      213: -3901011661973926638
+    second: fondo_tiles_11
+  - first:
+      213: 821225327261326305
+    second: fondo_tiles_12
+  - first:
+      213: -1622227971184496619
+    second: fondo_tiles_13
+  - first:
+      213: -3618127409733027445
+    second: fondo_tiles_14
+  - first:
+      213: -5580439410293134819
+    second: fondo_tiles_15
+  - first:
+      213: 7795240928520287332
+    second: fondo_tiles_16
+  - first:
+      213: -8392963374167974213
+    second: fondo_tiles_17
+  - first:
+      213: -7569818463485891892
+    second: fondo_tiles_18
+  - first:
+      213: 5897527956587053665
+    second: fondo_tiles_19
+  - first:
+      213: -6899284757318066682
+    second: fondo_tiles_20
+  - first:
+      213: 5110570563456354830
+    second: fondo_tiles_21
+  - first:
+      213: -1304299273642667929
+    second: fondo_tiles_22
+  - first:
+      213: 6473796968682693564
+    second: fondo_tiles_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 24
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fondo_bg_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 58
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b86a1eccd9d7409498ce01ef5a5f927d
+      internalID: -56337895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondo_bg_1
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 30
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2db33e2c185776418a6ba671b0813be
+      internalID: 1873488142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondo_bg_2
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 2
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87d1b4a02bbac9f4f8ce1aeb62633a5b
+      internalID: 818682543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondo_bg_3
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 58
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee40bf50ffbcbf94bb6edb209627426f
+      internalID: 1397484970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondo_bg_4
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 30
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a01de52193aa7e44fbcc765f6fc73fbd
+      internalID: -2139604553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondo_bg_5
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 2
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18eea2b86896a4b41bb3be6cc8592126
+      internalID: -757389826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondo_bg_6
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 58
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a60ab989dd6e4964793e45c087dc6360
+      internalID: 432451208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondo_bg_7
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 30
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8f7bd51e45c90c47a7701694d1ad716
+      internalID: 1576525106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondo_bg_8
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 2
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 354c7559f64251946820b9167565658d
+      internalID: -1760205902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondo_bg_9
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 58
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c74b002551159bc40812d18f03ac2e2f
+      internalID: -426970606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondo_bg_10
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 30
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7b9233fa6ff31a49812eb0df17dcc7e
+      internalID: 1954654084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondo_bg_11
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 2
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d9926208f56a454db591e360e81c88c
+      internalID: -205610832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondo_bg_12
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 58
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 660ec307402da1440bfe8e106d395687
+      internalID: 1466444852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondo_bg_13
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 30
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f984429e01cecc24fb0162dc197ce533
+      internalID: 172986988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondo_bg_14
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 2
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d811adc46e6b27458b2947d8ccec07d
+      internalID: 1994214172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondo_bg_15
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 58
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e9ee201ce2ed6947808251edec6607b
+      internalID: -1748416755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondo_bg_16
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 30
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52a6f28e32110da4b86952b0c40b18f2
+      internalID: 735801716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondo_bg_17
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 2
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f3db050a247b7b47be8807abdc382fc
+      internalID: -1490846759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondo_bg_18
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 58
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 254d56505eda10e4ca8b1e3308be5a1f
+      internalID: 1646434507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondo_bg_19
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 30
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22a568ce936707941a2948d6689660a4
+      internalID: -1210330011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondo_bg_20
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 2
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9f8cbe308578df4eaaa8b28772d4636
+      internalID: 1134006748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondo_bg_21
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 58
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7eabdaf69a48ff1479152aea1f295be0
+      internalID: -1375809725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondo_bg_22
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 30
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75ddc3f3451255f4296a4e1acc73fb19
+      internalID: 35217421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondo_bg_23
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 2
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 706a3680a699c97499faf09294874567
+      internalID: -798273082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2494fd9a2b5faf84393ca336e411724f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fondo_bg_0: -56337895
+      fondo_bg_1: 1873488142
+      fondo_bg_10: 1954654084
+      fondo_bg_11: -205610832
+      fondo_bg_12: 1466444852
+      fondo_bg_13: 172986988
+      fondo_bg_14: 1994214172
+      fondo_bg_15: -1748416755
+      fondo_bg_16: 735801716
+      fondo_bg_17: -1490846759
+      fondo_bg_18: 1646434507
+      fondo_bg_19: -1210330011
+      fondo_bg_2: 818682543
+      fondo_bg_20: 1134006748
+      fondo_bg_21: -1375809725
+      fondo_bg_22: 35217421
+      fondo_bg_23: -798273082
+      fondo_bg_3: 1397484970
+      fondo_bg_4: -2139604553
+      fondo_bg_5: -757389826
+      fondo_bg_6: 432451208
+      fondo_bg_7: 1576525106
+      fondo_bg_8: -1760205902
+      fondo_bg_9: -426970606
+      fondo_tiles_0: 8346807817223770508
+      fondo_tiles_1: -9203851952184938406
+      fondo_tiles_10: 3834360600433690243
+      fondo_tiles_11: -3901011661973926638
+      fondo_tiles_12: 821225327261326305
+      fondo_tiles_13: -1622227971184496619
+      fondo_tiles_14: -3618127409733027445
+      fondo_tiles_15: -5580439410293134819
+      fondo_tiles_16: 7795240928520287332
+      fondo_tiles_17: -8392963374167974213
+      fondo_tiles_18: -7569818463485891892
+      fondo_tiles_19: 5897527956587053665
+      fondo_tiles_2: -7703480146302329099
+      fondo_tiles_20: -6899284757318066682
+      fondo_tiles_21: 5110570563456354830
+      fondo_tiles_22: -1304299273642667929
+      fondo_tiles_23: 6473796968682693564
+      fondo_tiles_3: 700113141509908445
+      fondo_tiles_4: -325640195362350842
+      fondo_tiles_5: 3230554779956803529
+      fondo_tiles_6: -4209857272494855325
+      fondo_tiles_7: -5913483751362712744
+      fondo_tiles_8: -6970686909940177215
+      fondo_tiles_9: -6055566581449665975
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

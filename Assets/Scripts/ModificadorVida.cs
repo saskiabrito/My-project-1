@@ -2,31 +2,34 @@ using UnityEngine;
 
 public class ModificadorVida : MonoBehaviour
 {
-    public int cantidad = -10;   // negativo = daño, positivo = curación
+    public int cantidad = -1;
     public bool destruirAlTocar = true;
     public AudioClip sonido;
 
+    private bool usado = false;
+
     void OnTriggerEnter2D(Collider2D other)
     {
+        if (!other.CompareTag("Player")) return;
+        if (destruirAlTocar && usado) return;
+
         Salud salud = other.GetComponentInParent<Salud>();
+        if (salud == null) return;
 
-        if (salud != null)
+        if (cantidad < 0 && !salud.PuedeRecibirDano()) return;
+
+        if (destruirAlTocar) usado = true;
+
+        if (sonido != null)
         {
-            string tipo = cantidad >= 0 ? "Curación" : "Daño";
-            Debug.Log("[ModificadorVida] " + tipo + " ('" + gameObject.name + "') activado por '" + other.name + "' | Cantidad: " + cantidad);
+            AudioSource.PlayClipAtPoint(sonido, GameManager.GetListenerPosition(), 1f);
+        }
 
-            if (sonido != null)
-            {
-                GameManager.PlaySound2D(sonido);
-            }
+        salud.CambiarVida(cantidad);
 
-            salud.CambiarVida(cantidad);
-
-            if (destruirAlTocar)
-            {
-                Debug.Log("[ModificadorVida] Destruyendo objeto '" + gameObject.name + "'");
-                Destroy(gameObject);
-            }
+        if (destruirAlTocar)
+        {
+            Destroy(gameObject);
         }
     }
 }

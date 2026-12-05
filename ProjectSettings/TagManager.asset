@@ -5,6 +5,9 @@ TagManager:
   serializedVersion: 3
   tags:
   - Obstacle
+  - Enemy
+  - Ladder
+  - Water
   layers:
   - Default
   - TransparentFX

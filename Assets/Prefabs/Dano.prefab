@@ -10,11 +10,11 @@ GameObject:
   m_Component:
   - component: {fileID: 875448737450582527}
   - component: {fileID: 3877698469778384821}
-  - component: {fileID: 2347275020401081925}
   - component: {fileID: 2347275020401081926}
+  - component: {fileID: 2741639604740604129}
   m_Layer: 0
   m_Name: Dano
-  m_TagString: Untagged
+  m_TagString: Obstacle
   m_Icon: {fileID: 5132851093641282708, guid: 0000000000000000d000000000000000, type: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -81,10 +81,10 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 2
+  m_SortingOrder: 4
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
-  m_Color: {r: 1, g: 0, b: 0, a: 1}
+  m_Sprite: {fileID: -6201439586384320899, guid: a3bc6c4b104ec9f408de60a07c0522b3, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -94,8 +94,23 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
---- !u!58 &2347275020401081925
-CircleCollider2D:
+--- !u!114 &2347275020401081926
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6493388048182352973}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b63af1a3e7ccea46bd8a2945b7510cf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ModificadorVida
+  cantidad: -1
+  destruirAlTocar: 0
+  sonido: {fileID: 8300000, guid: ac69d339c61c208479c12122bbaaf81c, type: 3}
+--- !u!61 &2741639604740604129
+BoxCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -129,19 +144,14 @@ CircleCollider2D:
   m_CompositeOperation: 0
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
-  m_Radius: 0.5
---- !u!114 &2347275020401081926
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6493388048182352973}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6b63af1a3e7ccea46bd8a2945b7510cf, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ModificadorVida
-  cantidad: -10
-  destruirAlTocar: 1
-  sonido: {fileID: 8300000, guid: ac69d339c61c208479c12122bbaaf81c, type: 3}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 1, y: 0.6111111}
+    newSize: {x: 1, y: 1}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 0.95, y: 0.55}
+  m_EdgeRadius: 0

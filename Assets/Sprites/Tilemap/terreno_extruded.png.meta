@@ -1,0 +1,4979 @@
+fileFormatVersion: 2
+guid: 70c40419ff154f6499683c6f3bb5c754
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7872769940415158394
+    second: terreno_extruded_0
+  - first:
+      213: 5010285878388806373
+    second: terreno_extruded_1
+  - first:
+      213: 2412066879448577145
+    second: terreno_extruded_2
+  - first:
+      213: 1585787530231641090
+    second: terreno_extruded_3
+  - first:
+      213: 4783166738174840379
+    second: terreno_extruded_4
+  - first:
+      213: -1016020839764496384
+    second: terreno_extruded_5
+  - first:
+      213: -3104426854970472199
+    second: terreno_extruded_6
+  - first:
+      213: -1886183767607264158
+    second: terreno_extruded_7
+  - first:
+      213: -7180071116662230162
+    second: terreno_extruded_8
+  - first:
+      213: -8703606132014158386
+    second: terreno_extruded_9
+  - first:
+      213: 1825450267606647194
+    second: terreno_extruded_10
+  - first:
+      213: 7826319585090853552
+    second: terreno_extruded_11
+  - first:
+      213: -34804616005631462
+    second: terreno_extruded_12
+  - first:
+      213: 5004161804332954091
+    second: terreno_extruded_13
+  - first:
+      213: -8345279218059008887
+    second: terreno_extruded_14
+  - first:
+      213: 8927409921631699115
+    second: terreno_extruded_15
+  - first:
+      213: -8291424542842988906
+    second: terreno_extruded_16
+  - first:
+      213: 13023769345886298
+    second: terreno_extruded_17
+  - first:
+      213: -8068493915212959900
+    second: terreno_extruded_18
+  - first:
+      213: 6441431029355559254
+    second: terreno_extruded_19
+  - first:
+      213: -1993039053182858571
+    second: terreno_extruded_20
+  - first:
+      213: -2469956394143133188
+    second: terreno_extruded_21
+  - first:
+      213: -4741724667200127685
+    second: terreno_extruded_22
+  - first:
+      213: -6032842808738292130
+    second: terreno_extruded_23
+  - first:
+      213: 1624722325103251596
+    second: terreno_extruded_24
+  - first:
+      213: 6653495998550058191
+    second: terreno_extruded_25
+  - first:
+      213: 1660747115406117540
+    second: terreno_extruded_26
+  - first:
+      213: 2775791373066880255
+    second: terreno_extruded_27
+  - first:
+      213: -4868611217440471166
+    second: terreno_extruded_28
+  - first:
+      213: -6606294002822900146
+    second: terreno_extruded_29
+  - first:
+      213: 978323774002905260
+    second: terreno_extruded_30
+  - first:
+      213: 2936671450983750422
+    second: terreno_extruded_31
+  - first:
+      213: 996429532419212408
+    second: terreno_extruded_32
+  - first:
+      213: 3191236223201855949
+    second: terreno_extruded_33
+  - first:
+      213: 5456446699306909856
+    second: terreno_extruded_34
+  - first:
+      213: 3841675208563123021
+    second: terreno_extruded_35
+  - first:
+      213: -7897504204344900597
+    second: terreno_extruded_36
+  - first:
+      213: 7284261197350988732
+    second: terreno_extruded_37
+  - first:
+      213: 7954705270722198058
+    second: terreno_extruded_38
+  - first:
+      213: -7850644409056790829
+    second: terreno_extruded_39
+  - first:
+      213: 6064354894888327387
+    second: terreno_extruded_40
+  - first:
+      213: -6365964298388041944
+    second: terreno_extruded_41
+  - first:
+      213: 5087914641988344674
+    second: terreno_extruded_42
+  - first:
+      213: 7563256784726413391
+    second: terreno_extruded_43
+  - first:
+      213: -6631604917021984639
+    second: terreno_extruded_44
+  - first:
+      213: 1094708017654471079
+    second: terreno_extruded_45
+  - first:
+      213: 1723594753783491199
+    second: terreno_extruded_46
+  - first:
+      213: 2804697202132748268
+    second: terreno_extruded_47
+  - first:
+      213: 3757927975306160910
+    second: terreno_extruded_48
+  - first:
+      213: -4191181446402485953
+    second: terreno_extruded_49
+  - first:
+      213: -6862180714952268816
+    second: terreno_extruded_50
+  - first:
+      213: 3693983612763307099
+    second: terreno_extruded_51
+  - first:
+      213: 7005454973685080280
+    second: terreno_extruded_52
+  - first:
+      213: 1325843692576172418
+    second: terreno_extruded_53
+  - first:
+      213: 3394708807786796826
+    second: terreno_extruded_54
+  - first:
+      213: -6669870193138283834
+    second: terreno_extruded_55
+  - first:
+      213: 8946919548323692145
+    second: terreno_extruded_56
+  - first:
+      213: 8931812383052453364
+    second: terreno_extruded_57
+  - first:
+      213: 2311167543780384336
+    second: terreno_extruded_58
+  - first:
+      213: -3102671215084273890
+    second: terreno_extruded_59
+  - first:
+      213: -735871292615445941
+    second: terreno_extruded_60
+  - first:
+      213: 3120324559138401683
+    second: terreno_extruded_61
+  - first:
+      213: -2512291904029931771
+    second: terreno_extruded_62
+  - first:
+      213: -6355185155731832649
+    second: terreno_extruded_63
+  - first:
+      213: 365858870186072461
+    second: terreno_extruded_64
+  - first:
+      213: 3372795356278484103
+    second: terreno_extruded_65
+  - first:
+      213: 8059370246220308650
+    second: terreno_extruded_66
+  - first:
+      213: -129090557917178970
+    second: terreno_extruded_67
+  - first:
+      213: 1522128688763296153
+    second: terreno_extruded_68
+  - first:
+      213: 1600805356117926364
+    second: terreno_extruded_69
+  - first:
+      213: 8369725439973338427
+    second: terreno_extruded_70
+  - first:
+      213: 4733756340107320315
+    second: terreno_extruded_71
+  - first:
+      213: 857527301349611394
+    second: terreno_extruded_72
+  - first:
+      213: -3030227250676651860
+    second: terreno_extruded_73
+  - first:
+      213: -5780659522049639063
+    second: terreno_extruded_74
+  - first:
+      213: 8581039398977842991
+    second: terreno_extruded_75
+  - first:
+      213: -7372852637336246360
+    second: terreno_extruded_76
+  - first:
+      213: -799606923918153848
+    second: terreno_extruded_77
+  - first:
+      213: -4627585787959285810
+    second: terreno_extruded_78
+  - first:
+      213: 4304063950918734771
+    second: terreno_extruded_79
+  - first:
+      213: 3763646241125501979
+    second: terreno_extruded_80
+  - first:
+      213: -4093749740198142164
+    second: terreno_extruded_81
+  - first:
+      213: 1263834265898545725
+    second: terreno_extruded_82
+  - first:
+      213: -3824945049759202912
+    second: terreno_extruded_83
+  - first:
+      213: -1598651730582655869
+    second: terreno_extruded_84
+  - first:
+      213: 414594667959500608
+    second: terreno_extruded_85
+  - first:
+      213: 3688485916335467000
+    second: terreno_extruded_86
+  - first:
+      213: 1541517270606503789
+    second: terreno_extruded_87
+  - first:
+      213: 3896217556169592951
+    second: terreno_extruded_88
+  - first:
+      213: 3883734296119711970
+    second: terreno_extruded_89
+  - first:
+      213: -1633168791590621376
+    second: terreno_extruded_90
+  - first:
+      213: -6141673529530627371
+    second: terreno_extruded_91
+  - first:
+      213: 5782896812773036806
+    second: terreno_extruded_92
+  - first:
+      213: 6644442175042271591
+    second: terreno_extruded_93
+  - first:
+      213: -2386531429562437398
+    second: terreno_extruded_94
+  - first:
+      213: -5855390763353516972
+    second: terreno_extruded_95
+  - first:
+      213: -8511963597448673749
+    second: terreno_extruded_96
+  - first:
+      213: -2388699018261422613
+    second: terreno_extruded_97
+  - first:
+      213: 4005488637004743773
+    second: terreno_extruded_98
+  - first:
+      213: -9218155103449053566
+    second: terreno_extruded_99
+  - first:
+      213: -6259887277791119988
+    second: terreno_extruded_100
+  - first:
+      213: -2467934689531048650
+    second: terreno_extruded_101
+  - first:
+      213: 2277544670537228565
+    second: terreno_extruded_102
+  - first:
+      213: -224198247427205249
+    second: terreno_extruded_103
+  - first:
+      213: 7032867574675714883
+    second: terreno_extruded_104
+  - first:
+      213: 4636722829737545768
+    second: terreno_extruded_105
+  - first:
+      213: 8817591488580615874
+    second: terreno_extruded_106
+  - first:
+      213: -6504317174304720786
+    second: terreno_extruded_107
+  - first:
+      213: -147144559334321849
+    second: terreno_extruded_108
+  - first:
+      213: -6534667836377768237
+    second: terreno_extruded_109
+  - first:
+      213: -7579219060294016705
+    second: terreno_extruded_110
+  - first:
+      213: 8213015343924049448
+    second: terreno_extruded_111
+  - first:
+      213: -4518298040508279644
+    second: terreno_extruded_112
+  - first:
+      213: 1550136774293774467
+    second: terreno_extruded_113
+  - first:
+      213: -2335155918278162691
+    second: terreno_extruded_114
+  - first:
+      213: 6062814688373858804
+    second: terreno_extruded_115
+  - first:
+      213: -949382731859878119
+    second: terreno_extruded_116
+  - first:
+      213: -8097041248952507116
+    second: terreno_extruded_117
+  - first:
+      213: -4758032807709358601
+    second: terreno_extruded_118
+  - first:
+      213: 39358927151751233
+    second: terreno_extruded_119
+  - first:
+      213: 277804733968759610
+    second: terreno_extruded_120
+  - first:
+      213: -5648396261286332655
+    second: terreno_extruded_121
+  - first:
+      213: -3982890701814630485
+    second: terreno_extruded_122
+  - first:
+      213: -2512162207019563037
+    second: terreno_extruded_123
+  - first:
+      213: -5443926133540399568
+    second: terreno_extruded_124
+  - first:
+      213: 7176603896670860512
+    second: terreno_extruded_125
+  - first:
+      213: -6176528661274383
+    second: terreno_extruded_126
+  - first:
+      213: 5954027169437967081
+    second: terreno_extruded_127
+  - first:
+      213: -8192720439834115592
+    second: terreno_extruded_128
+  - first:
+      213: -5013400556762982256
+    second: terreno_extruded_129
+  - first:
+      213: 7069295201680379180
+    second: terreno_extruded_130
+  - first:
+      213: 2635018284513275111
+    second: terreno_extruded_131
+  - first:
+      213: 8040349378832589995
+    second: terreno_extruded_132
+  - first:
+      213: 4966184828703717947
+    second: terreno_extruded_133
+  - first:
+      213: -68290008885541779
+    second: terreno_extruded_134
+  - first:
+      213: -6170577548062108966
+    second: terreno_extruded_135
+  - first:
+      213: -3194458496195744572
+    second: terreno_extruded_136
+  - first:
+      213: 2773225326192735323
+    second: terreno_extruded_137
+  - first:
+      213: -3865990017622325376
+    second: terreno_extruded_138
+  - first:
+      213: -4411554772569061856
+    second: terreno_extruded_139
+  - first:
+      213: 5679979120703037500
+    second: terreno_extruded_140
+  - first:
+      213: 1390772173095216486
+    second: terreno_extruded_141
+  - first:
+      213: -651339589689605472
+    second: terreno_extruded_142
+  - first:
+      213: -1743483486408719579
+    second: terreno_extruded_143
+  - first:
+      213: 5761465569762185188
+    second: terreno_extruded_144
+  - first:
+      213: 220239556747997995
+    second: terreno_extruded_145
+  - first:
+      213: -4301586137250291439
+    second: terreno_extruded_146
+  - first:
+      213: 3245728002691693528
+    second: terreno_extruded_147
+  - first:
+      213: -2562973680539361318
+    second: terreno_extruded_148
+  - first:
+      213: -461187954551330471
+    second: terreno_extruded_149
+  - first:
+      213: 360006867413932716
+    second: terreno_extruded_150
+  - first:
+      213: 5694703898196233998
+    second: terreno_extruded_151
+  - first:
+      213: -2974791579992972994
+    second: terreno_extruded_152
+  - first:
+      213: -2682265629336266070
+    second: terreno_extruded_153
+  - first:
+      213: 9206584466701492865
+    second: terreno_extruded_154
+  - first:
+      213: -3723171864241770829
+    second: terreno_extruded_155
+  - first:
+      213: 4023360015424119006
+    second: terreno_extruded_156
+  - first:
+      213: -1858759717406845204
+    second: terreno_extruded_157
+  - first:
+      213: -8412646804485847900
+    second: terreno_extruded_158
+  - first:
+      213: 7002481603848149319
+    second: terreno_extruded_159
+  - first:
+      213: -547138504691003144
+    second: terreno_extruded_160
+  - first:
+      213: 1217393763813962773
+    second: terreno_extruded_161
+  - first:
+      213: 8030600098159402856
+    second: terreno_extruded_162
+  - first:
+      213: -2080125696228094750
+    second: terreno_extruded_163
+  - first:
+      213: -2680104840920889454
+    second: terreno_extruded_164
+  - first:
+      213: 9007889159633870886
+    second: terreno_extruded_165
+  - first:
+      213: -6636850913250328928
+    second: terreno_extruded_166
+  - first:
+      213: 8812417770809188058
+    second: terreno_extruded_167
+  - first:
+      213: -4570715329852122450
+    second: terreno_extruded_168
+  - first:
+      213: -271587071412009020
+    second: terreno_extruded_169
+  - first:
+      213: -9109754824320573492
+    second: terreno_extruded_170
+  - first:
+      213: 4410757129865903007
+    second: terreno_extruded_171
+  - first:
+      213: -2362341250642484241
+    second: terreno_extruded_172
+  - first:
+      213: -8454131770098710520
+    second: terreno_extruded_173
+  - first:
+      213: -6236475357221307768
+    second: terreno_extruded_174
+  - first:
+      213: -810210754702841181
+    second: terreno_extruded_175
+  - first:
+      213: -4351962637876001800
+    second: terreno_extruded_176
+  - first:
+      213: 130667509126348723
+    second: terreno_extruded_177
+  - first:
+      213: -2651762676046681853
+    second: terreno_extruded_178
+  - first:
+      213: -629904800071865812
+    second: terreno_extruded_179
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 18
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: terreno_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 178
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f58b11be21641d24bbab47cc280c9bdd
+      internalID: -1122066052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 178
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fc84a6ecea59084db7da82207b47bff
+      internalID: 1369467821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_2
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 178
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92d160a4e1960de40be04fdd579f5590
+      internalID: -1130927418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_3
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 178
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8985fb9044916434eb64d0149c167364
+      internalID: -1806371069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_4
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 178
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73c1ac1fa29ca9b40a6cad0508c93fe1
+      internalID: 2024966505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_5
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 178
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19c9496086443b84d865c67f365ed125
+      internalID: -1611178385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_6
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 178
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9de7430a191a46a4b806043d11e39cc0
+      internalID: -357416494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_7
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 178
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a512073b67a49ba4da4efa3e410b146d
+      internalID: -166040719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_8
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 178
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa4558d2c8aef1f418ab2aca5d314504
+      internalID: -834883985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_9
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 178
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5baee08aebb7d6947bfc99d8d0cc4fbc
+      internalID: 787621225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_10
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 178
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4ab7e47a36fea6419c354f08f0c397d
+      internalID: -902791016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_11
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 178
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 791c172dc858df84dbfedc2ea6533bea
+      internalID: -1558755612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_12
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 178
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d34dca7e9145904db08534e94bfffd5
+      internalID: -628326128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_13
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 178
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fe8d5ddc5f3b51479c309f501c98771
+      internalID: 369685402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_14
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 178
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b68ddb1106a2e1488271b19dce5c3ce
+      internalID: -1669143886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_15
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 178
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33ee86ba72b326047ac29f1c9f72f57a
+      internalID: -1042710894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_16
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 178
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ecb7e19c8285504f926fd0fc4007480
+      internalID: -1201924661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_17
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 178
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae80baac16801374cb76247a85e2fffb
+      internalID: -931574777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_18
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 178
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22141e269755aee4a9d44f858c6a73c2
+      internalID: -1754161775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_19
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 178
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b055b1b0de00ce40abc1ad6c73e219a
+      internalID: 208237199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_20
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 156
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fa6f06c4df7cae4e80ac9053560f870
+      internalID: 1657620533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_21
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 156
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44641559bbf599149997e42eab8d2845
+      internalID: 443680360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_22
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 156
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca7344bf518bb014ebee11fe0fbd8076
+      internalID: -967070241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_23
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 156
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e654082cbe38d8b4badd18f52ac78f7e
+      internalID: 2119223400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_24
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 156
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ac3965b8af47bd4cba4511a6bef72a7
+      internalID: 482678383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_25
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 156
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eade573d95fefc74983399190fb03048
+      internalID: 329442354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_26
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 156
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a085d91eb6bfaa1468f8b1afa573dee1
+      internalID: -1121513875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_27
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 156
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88b8f0146c838ec42b91c1180845e931
+      internalID: 381707796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_28
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 156
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2edc61d0cee0a194885c205c73ad7f4b
+      internalID: 1977991209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_29
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 156
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 543da6fb07b80ff44a5353e7c7a9b612
+      internalID: 1544269881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_30
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 156
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3492ef53d7d23b45bc01e363b5fde70
+      internalID: 1689753698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_31
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 156
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43aed54df6dca7c48932a38a92d84b52
+      internalID: -2096090686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_32
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 156
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe54c3ed09ebda3408b205754eb5f37e
+      internalID: -1026671921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_33
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 156
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69655008466ddbe4f8bb38dd3e76a8c8
+      internalID: 292864378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_34
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 156
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a4a14831d7b26e419924fde53876439
+      internalID: 661021105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_35
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 156
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 429821229f5cee14196d7ce51b19c5f7
+      internalID: -1518570039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_36
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 156
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08160c3285aed25479bee65f185567d1
+      internalID: -2020159070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_37
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 156
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 292e6f15a2590ff45bf40b98951f4467
+      internalID: 1531025320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_38
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 156
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cd6f7c981414a943b01549a777dd2b3
+      internalID: 713036997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_39
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 156
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f553d3d264ae824e8e60830fb420d9c
+      internalID: 1630178694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_40
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 134
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b9ca550be0631b438bdc0a12c956f59
+      internalID: -2091912594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_41
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 134
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09bab384ec11489438f4f0b8324f653e
+      internalID: -513204894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_42
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 134
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d706dd0597412904e8c26eb85ac83f5c
+      internalID: 1248182899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_43
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 134
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8dec0efa5ad575b46850bebdfad1d464
+      internalID: -1325947492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_44
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 134
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c018f3b02377d2c489dd95b2166631fd
+      internalID: -238352745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_45
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 134
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70b15b3e897ae444da0a5d0bf22f8cc9
+      internalID: -10995219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_46
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 134
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cd1c8e6852c5174e81f94cc44cfc092
+      internalID: -1286922409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_47
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 134
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ab197a92df8ac948832e9dcf16e071d
+      internalID: -1346361240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_48
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 134
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34e8ef973e191e3428a4826ffae7f5ce
+      internalID: -923100015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_49
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 134
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7547e1341fa4c2344a7ba8594486c9d1
+      internalID: 2111510586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_50
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 134
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ff00a0414151a346a896f1c820c470f
+      internalID: 604909679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_51
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 134
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 688887ecab40f8a44969825113461788
+      internalID: 723434881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_52
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 134
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2fd127b338fb3f48a33975539adf514
+      internalID: -650246558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_53
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 134
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d1aa832f1627d24d8c1231b12aca4cf
+      internalID: 1227282221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_54
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 134
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfece00aceb7ea54896ee56017764c0f
+      internalID: 579592105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_55
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 134
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 622787f52be73994faba149ba0bb048e
+      internalID: 320555181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_56
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 134
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b2ff722a454dd943827af6275f1f224
+      internalID: 236609919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_57
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 134
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2642a58582d078c4ba103d91202b0b51
+      internalID: -604014193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_58
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 134
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3328d345f2efbec41a90db8fa348e3d9
+      internalID: 1742710687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_59
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 134
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f44634116708bb14685aac4d109cd211
+      internalID: 34207114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_60
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 112
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 991f463b39ce4ba4f9ccccdd38916d41
+      internalID: -1616516018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_61
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 112
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8713fa1564363934388f4d9d0f5958bb
+      internalID: 2057052657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_62
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 112
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 881b2c4be8e415140acd469dba12aeab
+      internalID: 881575581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_63
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 112
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee657c63c67fc514ea53038fc4f49692
+      internalID: -1919918432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_64
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 112
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fe02d828ca2fce42affb8abecb9e999
+      internalID: 1796744388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_65
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 112
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fb8552dbd17c8440bb6a6754eeb3ffe
+      internalID: -1621506877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_66
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 112
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3174d9e9337b561489a53cad2723382a
+      internalID: 406083982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_67
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 112
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d23b7e761f1948d4dba3b318b7c337c0
+      internalID: -2051153446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_68
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 112
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e2cad9243e30ed44898c29e995badc6
+      internalID: -238693287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_69
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 112
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c0ff4a6a87aa8744a8ca5867be67308
+      internalID: -1653407597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_70
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 112
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a87314c4cfdaaf429287128ee1720ea
+      internalID: -258171169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_71
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 112
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b80500fa823b0eb4196cc29ff25979ad
+      internalID: -717639347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_72
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 112
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a81b8b9ccbf1eae40b4b5f2a8af8eda4
+      internalID: 933097398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_73
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 112
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f11c446edca4c8341aef9d1c7cbe88d1
+      internalID: 1696429308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_74
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 112
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5091fc26d20b3645b5c570499f53545
+      internalID: 1809538201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_75
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 112
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cee730adbe84240448a434b6974bb268
+      internalID: -227556198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_76
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 112
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10779243ff8c0574da022cd39c8d54e1
+      internalID: -1326052494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_77
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 112
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bdb9b7ca4fed7f42aa016570d3c7ce7
+      internalID: 920611498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_78
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 112
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5dadfe3aa2cee0142ba76068f8289725
+      internalID: 1288854182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_79
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 112
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 845b00c484a350b47acd9ed539024b91
+      internalID: 1565020424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_80
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 90
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7091dae7051d35149bc71d57b09390e3
+      internalID: -971195979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_81
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 90
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f181eafcafe1973439fc9e86f44e0cb9
+      internalID: -473669823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_82
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 90
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fae3501b73793e14e8fa2db6fdd7e2d8
+      internalID: -1327575651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_83
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 90
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81dd2f599b912a34f9bec69addf7c690
+      internalID: -747194953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_84
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 90
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 291bd9db085f6b140addc6c896ef3995
+      internalID: 83655987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_85
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 90
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a81d6377ddfa704eb1cbbcbd5f29c8f
+      internalID: 1410532886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_86
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 90
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 988d7412e6ec15f48bf71e89665f8948
+      internalID: -1619239203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_87
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 90
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5305fdfc55828e4db4c16dbb6422500
+      internalID: 1821311239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_88
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 90
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c747b2c18bc61e3459bd8226de3b99d3
+      internalID: -344217264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_89
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 90
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21028eaa9e872334a84a376e062ca417
+      internalID: -851604823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_90
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 90
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d926f0647dc058443b49c3a7a299d6b0
+      internalID: -372003957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_91
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 90
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab6ebcc9e20e43343b86dfd9fe56e096
+      internalID: -2109396484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_92
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 90
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97f7e0933da018c45ba3430a2542b520
+      internalID: -204423139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_93
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 90
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65d0ada4a701bc040b21d39ee8a86510
+      internalID: 503125146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_94
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 90
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9356d986991bd04db202bb0f28be242
+      internalID: -452958393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_95
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 90
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: beeca1c594161f445bd2f263a4b1c134
+      internalID: -866946475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_96
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 90
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 130aa19e4ccacdf42b7a7ebd97d9a445
+      internalID: -1073869806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_97
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 90
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e755258d8df8e543afd98c81dcd2442
+      internalID: -1578203925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_98
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 90
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa705587412160a42967e1c8b71e6530
+      internalID: -1514998338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_99
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 90
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6499cc37acf77cb46afbb7d9421179cb
+      internalID: 1675310222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_100
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 68
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75ae32ba481c8a44a9fbe4de493ecdfa
+      internalID: 2000578417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_101
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 68
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6296bdacdf19d894abca8d2034865313
+      internalID: 1632266410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_102
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 68
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94a8c828371390444b83e688392d91a3
+      internalID: -1908347551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_103
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 68
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae93ffc6c4d2cfa43997490e9c6b37e3
+      internalID: -321198136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_104
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 68
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ac0fa0153c4cef47b31a5fde049986a
+      internalID: -25309334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_105
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 68
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec58e5cb73a42a44395fdb027aac97d7
+      internalID: -39878047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_106
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 68
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fda36bf53606bec479ddf6adafb22c68
+      internalID: 1246802497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_107
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 68
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 077e72fda3efd5a49b3b9ba5e1bfe113
+      internalID: -167458847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_108
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 68
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 360b065dd20ff4843908c708f794e7c4
+      internalID: 1270140546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_109
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 68
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2e5be957abf6ad429ae0f6518db09f6
+      internalID: -676936397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_110
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 68
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6722decd47fc7614a81beb4ea9b1d05b
+      internalID: -1042075278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_111
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 68
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9265db778d2d881418565c73785471da
+      internalID: -198721713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_112
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 68
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c709abbd1f0e4749a28e072b11ff532
+      internalID: -1375001967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_113
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 68
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d77caf8081434e7438a9903d8a07d0e4
+      internalID: -777526050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_114
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 68
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78c157da0f0e20c4f81d0ec8fa4049e3
+      internalID: -2043384945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_115
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 68
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ac77632767e48e4284fb577ad1aed44
+      internalID: 1769773983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_116
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 68
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e17f66584ac5a7643b7c6240e81c38aa
+      internalID: 566965883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_117
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 68
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7720063aeae88a84abc34c9d099fe619
+      internalID: 595075343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_118
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 68
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f8bb09423ecfb34c9195a20764e581d
+      internalID: -326873389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_119
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 68
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12fa241a017c7cc4f8781638c49a06a1
+      internalID: 355125074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_120
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 46
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f54853b89c6ac16428770647c2041a5d
+      internalID: -1485342660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_121
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 46
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c441d7db2b958ea41b9ff33ab0f67cb2
+      internalID: -1972781968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_122
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 46
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dae2be69cae36d340ab1e9cd3feeb637
+      internalID: 936190718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_123
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 46
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 753431b36f670a6468a7fd8646aa4e8f
+      internalID: -1737577577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_124
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 46
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9339d2a527e4e0b4e9e692d8acb7d13b
+      internalID: 2002314235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_125
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 46
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d87b67b01c6eab64aa0b0f7131ebbcf8
+      internalID: 733710441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_126
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 46
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11f0a8f8fd1f1a14b81f9f67a1b2ffd5
+      internalID: -1837443769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_127
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 46
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6a3ea61f33d20b40a7c27cad162afe7
+      internalID: -316484287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_128
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 46
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01738c80fbd0bcb46b5fdd463c2096ab
+      internalID: 782872786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_129
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 46
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9d07c1b04643714b84ec89855ed149e
+      internalID: -305735276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_130
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 46
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c5ac7b35a01cab4a8b83b491b275ebb
+      internalID: 569348382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_131
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 46
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81e0cb6a03fe5324391f1ddea75623cf
+      internalID: 957691717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_132
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 46
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3ca9323961ffac47ad080885e2000ce
+      internalID: -244385923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_133
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 46
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a74172fc75aba9647abc5726448eed81
+      internalID: -838881014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_134
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 46
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbbd7190181b23b45828dab74bbd3e4e
+      internalID: 684426248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_135
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 46
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1ae4054a34e61949bed1687532f8494
+      internalID: -1430800248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_136
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 46
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f6476d279675a443a36bc2850a95bef
+      internalID: 472891052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_137
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 46
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6eb664652823c864e9e2c4edede6f200
+      internalID: 1953358052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_138
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 46
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f041db3938419a44bb32c97cfae89639
+      internalID: -1522938096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_139
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 46
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56855643839f1184594344b3c3a79572
+      internalID: 1288693420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_140
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 24
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1eda7170a4855384c8c3a8c2d5cf6c51
+      internalID: -1187082282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_141
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 24
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 828c466971c90144f8e0268fc73a7ddc
+      internalID: 86920848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_142
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 24
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 061eb7c6c17128f439dd13038ef80294
+      internalID: 837760955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_143
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 24
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a6410df69fe1584f8aea898afde172b
+      internalID: 209011914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_144
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 24
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2387e2b132676b41a1c56b8c5deac8d
+      internalID: -747751666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_145
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 24
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bf827d0ee629e1458ef03394f828fa1
+      internalID: 164057769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_146
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 24
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c75168bb4a9e8e7408c9f4b7bf029f8e
+      internalID: -1316121005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_147
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 24
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4622f59c172c5f34d9baa6990244c8f9
+      internalID: 825269548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_148
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 24
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0736e9c09f503ae4eb41c0c63f74e2cd
+      internalID: 1461669500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_149
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 24
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b6bdc629546dc4419151d30f68ca174
+      internalID: -1596362928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_150
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 24
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 271b37d19f4fbf84c9d78961ed07ab32
+      internalID: -636642223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_151
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 24
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89b52284b45c8334b8d644576f1a61aa
+      internalID: -847901350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_152
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 24
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 090ad7ac48ebef7479723e410a8ad9f1
+      internalID: -999448041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_153
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 24
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78464baeaa8513a41aed18833f53ad3e
+      internalID: -789639521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_154
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 24
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77afdf46154305f499fbe016352880f7
+      internalID: -1652207396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_155
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 24
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e56d098aacf996046918766fb369f4b6
+      internalID: 805822649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_156
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 24
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf944d3b7fe80cb4289ac9d5fb8331a0
+      internalID: 880371229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_157
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 24
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aeb8ca336f1ae6943ba423641c8e1dc7
+      internalID: 1114520586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_158
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 24
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 444a808f564eddd42ab6dea642b8b756
+      internalID: 2125653079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_159
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 24
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 419728c95b50bc64598347889a51602a
+      internalID: -517392543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_160
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 2
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 728a31b1142fbb54e8826014d7204433
+      internalID: -1341624015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_161
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 2
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eafdd874e7a037449abe2e68f62dd0ee
+      internalID: -1405841854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_162
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 2
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb7c728a64f113c42922e7b588283690
+      internalID: -990362225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_163
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 2
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 147e56276712b9245b16950637d8f7bf
+      internalID: 532442545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_164
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 2
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39dc93cd343b5914ca2cbed3936c2903
+      internalID: 785071313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_165
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 2
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8015ffa63b1691243a2bf89ba16cd2c5
+      internalID: -1242377194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_166
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 2
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3061d513d3310794e958a6bb2a21d6ef
+      internalID: 1961171326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_167
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 2
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53f86dc6723a48e47967435de3354065
+      internalID: 892641611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_168
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 2
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 676b819e813247a40a71e730165ed39a
+      internalID: -258676521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_169
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 2
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7ebce4f4ca21454d905f387975e2bba
+      internalID: -744210562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_170
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 2
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d0df21812455284abe7948924b60f6c
+      internalID: 2100121459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_171
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 2
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5775b942de5afc64392e35058a0afb32
+      internalID: -1756531621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_172
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 2
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 184ec2f9615f2be43b340091d7b179b5
+      internalID: 1116445441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_173
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 2
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84fcfd8706e59de45b474cf04d353bf3
+      internalID: 1566511789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_174
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 2
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e48c8382e57e2fd4895924f7bd24cb73
+      internalID: -1463330805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_175
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 2
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d479756cd56b9fc47b0a3666a1886496
+      internalID: -770438803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_176
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 2
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdfca7df7bee33b46840b97550d63e43
+      internalID: -1057103249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_177
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 2
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e57a904512bbfec4fac4cefa3df65b34
+      internalID: 1906790743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_178
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 2
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c06721070e827ce43981e14c412b72c7
+      internalID: -1056871481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: terreno_179
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 2
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e87500d8649e3164bb59bed9b531d36d
+      internalID: 408861780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ace00c7fae483f249a83f5fdea27141d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      terreno_0: -1122066052
+      terreno_1: 1369467821
+      terreno_10: -902791016
+      terreno_100: 2000578417
+      terreno_101: 1632266410
+      terreno_102: -1908347551
+      terreno_103: -321198136
+      terreno_104: -25309334
+      terreno_105: -39878047
+      terreno_106: 1246802497
+      terreno_107: -167458847
+      terreno_108: 1270140546
+      terreno_109: -676936397
+      terreno_11: -1558755612
+      terreno_110: -1042075278
+      terreno_111: -198721713
+      terreno_112: -1375001967
+      terreno_113: -777526050
+      terreno_114: -2043384945
+      terreno_115: 1769773983
+      terreno_116: 566965883
+      terreno_117: 595075343
+      terreno_118: -326873389
+      terreno_119: 355125074
+      terreno_12: -628326128
+      terreno_120: -1485342660
+      terreno_121: -1972781968
+      terreno_122: 936190718
+      terreno_123: -1737577577
+      terreno_124: 2002314235
+      terreno_125: 733710441
+      terreno_126: -1837443769
+      terreno_127: -316484287
+      terreno_128: 782872786
+      terreno_129: -305735276
+      terreno_13: 369685402
+      terreno_130: 569348382
+      terreno_131: 957691717
+      terreno_132: -244385923
+      terreno_133: -838881014
+      terreno_134: 684426248
+      terreno_135: -1430800248
+      terreno_136: 472891052
+      terreno_137: 1953358052
+      terreno_138: -1522938096
+      terreno_139: 1288693420
+      terreno_14: -1669143886
+      terreno_140: -1187082282
+      terreno_141: 86920848
+      terreno_142: 837760955
+      terreno_143: 209011914
+      terreno_144: -747751666
+      terreno_145: 164057769
+      terreno_146: -1316121005
+      terreno_147: 825269548
+      terreno_148: 1461669500
+      terreno_149: -1596362928
+      terreno_15: -1042710894
+      terreno_150: -636642223
+      terreno_151: -847901350
+      terreno_152: -999448041
+      terreno_153: -789639521
+      terreno_154: -1652207396
+      terreno_155: 805822649
+      terreno_156: 880371229
+      terreno_157: 1114520586
+      terreno_158: 2125653079
+      terreno_159: -517392543
+      terreno_16: -1201924661
+      terreno_160: -1341624015
+      terreno_161: -1405841854
+      terreno_162: -990362225
+      terreno_163: 532442545
+      terreno_164: 785071313
+      terreno_165: -1242377194
+      terreno_166: 1961171326
+      terreno_167: 892641611
+      terreno_168: -258676521
+      terreno_169: -744210562
+      terreno_17: -931574777
+      terreno_170: 2100121459
+      terreno_171: -1756531621
+      terreno_172: 1116445441
+      terreno_173: 1566511789
+      terreno_174: -1463330805
+      terreno_175: -770438803
+      terreno_176: -1057103249
+      terreno_177: 1906790743
+      terreno_178: -1056871481
+      terreno_179: 408861780
+      terreno_18: -1754161775
+      terreno_19: 208237199
+      terreno_2: -1130927418
+      terreno_20: 1657620533
+      terreno_21: 443680360
+      terreno_22: -967070241
+      terreno_23: 2119223400
+      terreno_24: 482678383
+      terreno_25: 329442354
+      terreno_26: -1121513875
+      terreno_27: 381707796
+      terreno_28: 1977991209
+      terreno_29: 1544269881
+      terreno_3: -1806371069
+      terreno_30: 1689753698
+      terreno_31: -2096090686
+      terreno_32: -1026671921
+      terreno_33: 292864378
+      terreno_34: 661021105
+      terreno_35: -1518570039
+      terreno_36: -2020159070
+      terreno_37: 1531025320
+      terreno_38: 713036997
+      terreno_39: 1630178694
+      terreno_4: 2024966505
+      terreno_40: -2091912594
+      terreno_41: -513204894
+      terreno_42: 1248182899
+      terreno_43: -1325947492
+      terreno_44: -238352745
+      terreno_45: -10995219
+      terreno_46: -1286922409
+      terreno_47: -1346361240
+      terreno_48: -923100015
+      terreno_49: 2111510586
+      terreno_5: -1611178385
+      terreno_50: 604909679
+      terreno_51: 723434881
+      terreno_52: -650246558
+      terreno_53: 1227282221
+      terreno_54: 579592105
+      terreno_55: 320555181
+      terreno_56: 236609919
+      terreno_57: -604014193
+      terreno_58: 1742710687
+      terreno_59: 34207114
+      terreno_6: -357416494
+      terreno_60: -1616516018
+      terreno_61: 2057052657
+      terreno_62: 881575581
+      terreno_63: -1919918432
+      terreno_64: 1796744388
+      terreno_65: -1621506877
+      terreno_66: 406083982
+      terreno_67: -2051153446
+      terreno_68: -238693287
+      terreno_69: -1653407597
+      terreno_7: -166040719
+      terreno_70: -258171169
+      terreno_71: -717639347
+      terreno_72: 933097398
+      terreno_73: 1696429308
+      terreno_74: 1809538201
+      terreno_75: -227556198
+      terreno_76: -1326052494
+      terreno_77: 920611498
+      terreno_78: 1288854182
+      terreno_79: 1565020424
+      terreno_8: -834883985
+      terreno_80: -971195979
+      terreno_81: -473669823
+      terreno_82: -1327575651
+      terreno_83: -747194953
+      terreno_84: 83655987
+      terreno_85: 1410532886
+      terreno_86: -1619239203
+      terreno_87: 1821311239
+      terreno_88: -344217264
+      terreno_89: -851604823
+      terreno_9: 787621225
+      terreno_90: -372003957
+      terreno_91: -2109396484
+      terreno_92: -204423139
+      terreno_93: 503125146
+      terreno_94: -452958393
+      terreno_95: -866946475
+      terreno_96: -1073869806
+      terreno_97: -1578203925
+      terreno_98: -1514998338
+      terreno_99: 1675310222
+      terreno_extruded_0: -7872769940415158394
+      terreno_extruded_1: 5010285878388806373
+      terreno_extruded_10: 1825450267606647194
+      terreno_extruded_100: -6259887277791119988
+      terreno_extruded_101: -2467934689531048650
+      terreno_extruded_102: 2277544670537228565
+      terreno_extruded_103: -224198247427205249
+      terreno_extruded_104: 7032867574675714883
+      terreno_extruded_105: 4636722829737545768
+      terreno_extruded_106: 8817591488580615874
+      terreno_extruded_107: -6504317174304720786
+      terreno_extruded_108: -147144559334321849
+      terreno_extruded_109: -6534667836377768237
+      terreno_extruded_11: 7826319585090853552
+      terreno_extruded_110: -7579219060294016705
+      terreno_extruded_111: 8213015343924049448
+      terreno_extruded_112: -4518298040508279644
+      terreno_extruded_113: 1550136774293774467
+      terreno_extruded_114: -2335155918278162691
+      terreno_extruded_115: 6062814688373858804
+      terreno_extruded_116: -949382731859878119
+      terreno_extruded_117: -8097041248952507116
+      terreno_extruded_118: -4758032807709358601
+      terreno_extruded_119: 39358927151751233
+      terreno_extruded_12: -34804616005631462
+      terreno_extruded_120: 277804733968759610
+      terreno_extruded_121: -5648396261286332655
+      terreno_extruded_122: -3982890701814630485
+      terreno_extruded_123: -2512162207019563037
+      terreno_extruded_124: -5443926133540399568
+      terreno_extruded_125: 7176603896670860512
+      terreno_extruded_126: -6176528661274383
+      terreno_extruded_127: 5954027169437967081
+      terreno_extruded_128: -8192720439834115592
+      terreno_extruded_129: -5013400556762982256
+      terreno_extruded_13: 5004161804332954091
+      terreno_extruded_130: 7069295201680379180
+      terreno_extruded_131: 2635018284513275111
+      terreno_extruded_132: 8040349378832589995
+      terreno_extruded_133: 4966184828703717947
+      terreno_extruded_134: -68290008885541779
+      terreno_extruded_135: -6170577548062108966
+      terreno_extruded_136: -3194458496195744572
+      terreno_extruded_137: 2773225326192735323
+      terreno_extruded_138: -3865990017622325376
+      terreno_extruded_139: -4411554772569061856
+      terreno_extruded_14: -8345279218059008887
+      terreno_extruded_140: 5679979120703037500
+      terreno_extruded_141: 1390772173095216486
+      terreno_extruded_142: -651339589689605472
+      terreno_extruded_143: -1743483486408719579
+      terreno_extruded_144: 5761465569762185188
+      terreno_extruded_145: 220239556747997995
+      terreno_extruded_146: -4301586137250291439
+      terreno_extruded_147: 3245728002691693528
+      terreno_extruded_148: -2562973680539361318
+      terreno_extruded_149: -461187954551330471
+      terreno_extruded_15: 8927409921631699115
+      terreno_extruded_150: 360006867413932716
+      terreno_extruded_151: 5694703898196233998
+      terreno_extruded_152: -2974791579992972994
+      terreno_extruded_153: -2682265629336266070
+      terreno_extruded_154: 9206584466701492865
+      terreno_extruded_155: -3723171864241770829
+      terreno_extruded_156: 4023360015424119006
+      terreno_extruded_157: -1858759717406845204
+      terreno_extruded_158: -8412646804485847900
+      terreno_extruded_159: 7002481603848149319
+      terreno_extruded_16: -8291424542842988906
+      terreno_extruded_160: -547138504691003144
+      terreno_extruded_161: 1217393763813962773
+      terreno_extruded_162: 8030600098159402856
+      terreno_extruded_163: -2080125696228094750
+      terreno_extruded_164: -2680104840920889454
+      terreno_extruded_165: 9007889159633870886
+      terreno_extruded_166: -6636850913250328928
+      terreno_extruded_167: 8812417770809188058
+      terreno_extruded_168: -4570715329852122450
+      terreno_extruded_169: -271587071412009020
+      terreno_extruded_17: 13023769345886298
+      terreno_extruded_170: -9109754824320573492
+      terreno_extruded_171: 4410757129865903007
+      terreno_extruded_172: -2362341250642484241
+      terreno_extruded_173: -8454131770098710520
+      terreno_extruded_174: -6236475357221307768
+      terreno_extruded_175: -810210754702841181
+      terreno_extruded_176: -4351962637876001800
+      terreno_extruded_177: 130667509126348723
+      terreno_extruded_178: -2651762676046681853
+      terreno_extruded_179: -629904800071865812
+      terreno_extruded_18: -8068493915212959900
+      terreno_extruded_19: 6441431029355559254
+      terreno_extruded_2: 2412066879448577145
+      terreno_extruded_20: -1993039053182858571
+      terreno_extruded_21: -2469956394143133188
+      terreno_extruded_22: -4741724667200127685
+      terreno_extruded_23: -6032842808738292130
+      terreno_extruded_24: 1624722325103251596
+      terreno_extruded_25: 6653495998550058191
+      terreno_extruded_26: 1660747115406117540
+      terreno_extruded_27: 2775791373066880255
+      terreno_extruded_28: -4868611217440471166
+      terreno_extruded_29: -6606294002822900146
+      terreno_extruded_3: 1585787530231641090
+      terreno_extruded_30: 978323774002905260
+      terreno_extruded_31: 2936671450983750422
+      terreno_extruded_32: 996429532419212408
+      terreno_extruded_33: 3191236223201855949
+      terreno_extruded_34: 5456446699306909856
+      terreno_extruded_35: 3841675208563123021
+      terreno_extruded_36: -7897504204344900597
+      terreno_extruded_37: 7284261197350988732
+      terreno_extruded_38: 7954705270722198058
+      terreno_extruded_39: -7850644409056790829
+      terreno_extruded_4: 4783166738174840379
+      terreno_extruded_40: 6064354894888327387
+      terreno_extruded_41: -6365964298388041944
+      terreno_extruded_42: 5087914641988344674
+      terreno_extruded_43: 7563256784726413391
+      terreno_extruded_44: -6631604917021984639
+      terreno_extruded_45: 1094708017654471079
+      terreno_extruded_46: 1723594753783491199
+      terreno_extruded_47: 2804697202132748268
+      terreno_extruded_48: 3757927975306160910
+      terreno_extruded_49: -4191181446402485953
+      terreno_extruded_5: -1016020839764496384
+      terreno_extruded_50: -6862180714952268816
+      terreno_extruded_51: 3693983612763307099
+      terreno_extruded_52: 7005454973685080280
+      terreno_extruded_53: 1325843692576172418
+      terreno_extruded_54: 3394708807786796826
+      terreno_extruded_55: -6669870193138283834
+      terreno_extruded_56: 8946919548323692145
+      terreno_extruded_57: 8931812383052453364
+      terreno_extruded_58: 2311167543780384336
+      terreno_extruded_59: -3102671215084273890
+      terreno_extruded_6: -3104426854970472199
+      terreno_extruded_60: -735871292615445941
+      terreno_extruded_61: 3120324559138401683
+      terreno_extruded_62: -2512291904029931771
+      terreno_extruded_63: -6355185155731832649
+      terreno_extruded_64: 365858870186072461
+      terreno_extruded_65: 3372795356278484103
+      terreno_extruded_66: 8059370246220308650
+      terreno_extruded_67: -129090557917178970
+      terreno_extruded_68: 1522128688763296153
+      terreno_extruded_69: 1600805356117926364
+      terreno_extruded_7: -1886183767607264158
+      terreno_extruded_70: 8369725439973338427
+      terreno_extruded_71: 4733756340107320315
+      terreno_extruded_72: 857527301349611394
+      terreno_extruded_73: -3030227250676651860
+      terreno_extruded_74: -5780659522049639063
+      terreno_extruded_75: 8581039398977842991
+      terreno_extruded_76: -7372852637336246360
+      terreno_extruded_77: -799606923918153848
+      terreno_extruded_78: -4627585787959285810
+      terreno_extruded_79: 4304063950918734771
+      terreno_extruded_8: -7180071116662230162
+      terreno_extruded_80: 3763646241125501979
+      terreno_extruded_81: -4093749740198142164
+      terreno_extruded_82: 1263834265898545725
+      terreno_extruded_83: -3824945049759202912
+      terreno_extruded_84: -1598651730582655869
+      terreno_extruded_85: 414594667959500608
+      terreno_extruded_86: 3688485916335467000
+      terreno_extruded_87: 1541517270606503789
+      terreno_extruded_88: 3896217556169592951
+      terreno_extruded_89: 3883734296119711970
+      terreno_extruded_9: -8703606132014158386
+      terreno_extruded_90: -1633168791590621376
+      terreno_extruded_91: -6141673529530627371
+      terreno_extruded_92: 5782896812773036806
+      terreno_extruded_93: 6644442175042271591
+      terreno_extruded_94: -2386531429562437398
+      terreno_extruded_95: -5855390763353516972
+      terreno_extruded_96: -8511963597448673749
+      terreno_extruded_97: -2388699018261422613
+      terreno_extruded_98: 4005488637004743773
+      terreno_extruded_99: -9218155103449053566
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

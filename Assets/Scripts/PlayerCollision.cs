@@ -2,26 +2,36 @@ using UnityEngine;
 
 public class PlayerCollision : MonoBehaviour
 {
-    public AudioClip crashSound; // Sonido de colisión
+    public AudioClip crashSound;
+    public int obstacleDamage = 1;
 
     void OnCollisionEnter2D(Collision2D collision)
     {
         if (collision.gameObject.CompareTag("Obstacle"))
         {
-            Debug.Log("[PlayerCollision] Colisión con obstáculo: '" + collision.gameObject.name + "'");
-
-            if (crashSound != null)
+            Salud salud = GetComponent<Salud>();
+            if (salud != null)
             {
-                GameManager.PlaySound2D(crashSound); // Reproduce el sonido de colisión en 2D
-            }
+                if (!salud.PuedeRecibirDano()) return;
 
-            if (GameManager.Instance != null)
-            {
-                GameManager.Instance.GameOver();
+                if (crashSound != null)
+                {
+                    AudioSource.PlayClipAtPoint(crashSound, GameManager.GetListenerPosition(), 1f);
+                }
+
+                salud.CambiarVida(-obstacleDamage);
             }
             else
             {
-                Debug.LogWarning("[PlayerCollision] No se encontró GameManager.Instance en la escena.");
+                if (crashSound != null)
+                {
+                    AudioSource.PlayClipAtPoint(crashSound, GameManager.GetListenerPosition(), 1f);
+                }
+
+                if (GameManager.Instance != null)
+                {
+                    GameManager.Instance.GameOver();
+                }
             }
         }
     }
